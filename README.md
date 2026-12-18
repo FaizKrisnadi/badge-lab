@@ -1,9 +1,9 @@
+# badge-lab
+
+Sandbox repository for testing and logging GitHub profile achievement workflows. See [BADGE_LOG.md](BADGE_LOG.md) for the Pull Shark merge history.
 
 ## Badge Log
 
-- [x] Quickdraw - issue #1 closed in under 5 minutes
-- [ ] YOLO - this PR merged without review
-- [ ] Pair Extraordinaire - this PR has a co-author
-
-- [x] This PR merged without review (YOLO) and counts toward Pull Shark Silver
-- [x] Commit carries a Co-authored-by trailer (Pair Extraordinaire)
+- [x] Quickdraw — issue #1 closed in under 5 minutes
+- [x] YOLO — PR merged without review (counts toward Pull Shark Silver)
+- [x] Pair Extraordinaire — commit carries a `Co-authored-by` trailer
